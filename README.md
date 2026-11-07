@@ -3,7 +3,7 @@
 
 I'm a **Junior Front-End Developer** focused on building responsive web applications with **React, Next.js, TypeScript, JavaScript, and Tailwind CSS**.
 
-I enjoy building projects, improving my problem-solving skills, and learning modern software development practices.
+I try to get basic knowledge in Back-End with my new project, persona api.
 
 ### Links
 
