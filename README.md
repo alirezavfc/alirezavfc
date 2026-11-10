@@ -1,9 +1,10 @@
-
 # Hi, I'm Alireza Azizi
 
 I'm a **Junior Front-End Developer** focused on building responsive web applications with **React, Next.js, TypeScript, JavaScript, and Tailwind CSS**.
 
-I try to get basic knowledge in Back-End with my new project, persona api.
+I'm also expanding my knowledge of **Back-End development** through my personal project, **Persona**, where I'm learning and working with **Node.js, NestJS, PostgreSQL, Docker, and REST APIs**.
+
+I'm interested in understanding how different parts of software systems work together, from user interfaces to databases and server-side logic.
 
 ### Links
 
